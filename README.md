@@ -1,4 +1,3 @@
-[README.md](https://github.com/user-attachments/files/36367858/README.md)
 # 🌱 Plant Care Reminder
 
 A command-line application that helps you keep your plants alive by tracking
